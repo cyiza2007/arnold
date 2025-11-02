@@ -1,0 +1,8 @@
+Home work 
+
+https://github.com/bradtraversy/50project50day 
+task: - creat a new branch in your  Git hub repository
+         - find one of the projects and clone it to your local repository
+         - create a new file called homework.text and wirte this
+             Home work on it.
+-	Push the whole content on your new branch.
